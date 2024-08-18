@@ -1,5 +1,3 @@
-## URC 2025 Sprint Plan
-
 This page outlines the sprint structure and timeline for the URC 2025 project. Each sprint focuses on specific goals to ensure steady progress throughout the academic year and successful preparation for the URC competition.
 
 ### Sprint Overview
