@@ -14,7 +14,7 @@ This page outlines the sprint structure and timeline for the URC 2025 project. E
 | [Sprint 7: Final Polishing and Release Prep](#sprint-7-final-polishing-and-release-prep) | April 28, 2025     | May 25, 2025       | Finalize all aspects and prepare for the release. |
 | [Sprint 8: Retrospective and Maintenance](#sprint-8-retrospective-and-maintenance) | May 26, 2025       | June 01, 2025      | Conduct a project retrospective and address any outstanding issues. |
 
-## URC 2025 - Sprint 0: Pre-Semester Planning
+## Sprint 0: Pre-Semester Planning
 - **Start Date**: June 1, 2024
 - **Due Date**: September 15, 2024
 
@@ -25,7 +25,7 @@ Additionally, the sprint will include team-wide discussions to establish the tec
 
 ---
 
-## URC 2025 - Sprint 1: Core Development
+## Sprint 1: Core Development
 - **Start Date**: September 16, 2024
 - **Due Date**: October 20, 2024
 
@@ -36,7 +36,7 @@ The team will prioritize developing critical components that other features depe
 
 ---
 
-## URC 2025 - Sprint 2: Testing and Refinement
+## Sprint 2: Testing and Refinement
 - **Start Date**: October 21, 2024
 - **Due Date**: November 10, 2024
 
@@ -47,7 +47,7 @@ This sprint is also an opportunity for early refinement of features based on fee
 
 ---
 
-## URC 2025 - Sprint 3: Feature Completion
+## Sprint 3: Feature Completion
 - **Start Date**: November 11, 2024
 - **Due Date**: December 01, 2024
 
@@ -58,7 +58,7 @@ In this phase, the team will finalize critical features like autonomy, navigatio
 
 ---
 
-## URC 2025 - Sprint 4: Performance and Optimization
+## Sprint 4: Performance and Optimization
 - **Start Date**: December 02, 2024
 - **Due Date**: January 26, 2025
 
@@ -71,7 +71,7 @@ The goal by the end of this sprint is to have a highly optimized, efficient syst
 
 ---
 
-## URC 2025 - Sprint 5: Simulator Integration and Testing
+## Sprint 5: Simulator Integration and Testing
 - **Start Date**: January 27, 2025
 - **Due Date**: February 23, 2025
 
@@ -82,7 +82,7 @@ The simulator will be used to validate the behavior of the autonomy software, na
 
 ---
 
-## URC 2025 - Sprint 6: Final Testing and Refinement
+## Sprint 6: Final Testing and Refinement
 - **Start Date**: February 24, 2025
 - **Due Date**: April 27, 2025
 
@@ -93,18 +93,18 @@ Any remaining bugs or issues will be addressed, and the team will work to polish
 
 ---
 
-## URC 2025 - Sprint 7: Final Polishing and Release Prep
+## Sprint 7: Final Polishing and Release Prep
 - **Start Date**: April 28, 2025
 - **Due Date**: May 25, 2025
 
 **Description**: February 24, 2025
-Sprint 7 is dedicated to finalizing the rover’s software and preparing for the release version that will be used in the URC competition. The team will work on any final polishing that is needed, including minor bug fixes, UI/UX improvements, and ensuring that all systems are fully functional.
+Sprint 7 is dedicated to finalizing the rover’s software and preparing for the release version that will be used in the URC competition. The team will work on any final polishing that is needed, including minor bug fixes and ensuring that all systems are fully functional.
 
 This sprint will also involve preparing all final documentation, including user manuals, API documentation, and any materials required for the competition. The primary goal is to ensure that everything is ready for a smooth handoff to the competition phase.
 
 ---
 
-## URC 2025 - Sprint 8: Retrospective and Maintenance
+## Sprint 8: Retrospective and Maintenance
 - **Start Date**: May 26, 2025 
 - **Due Date**: June 01, 2025
 
